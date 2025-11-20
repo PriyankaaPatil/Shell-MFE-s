@@ -1,0 +1,8 @@
+{
+  "repoTasMfe": {
+    "remoteEntry": "http://localhost:4201/remoteEntry.js"
+  },
+  "repoFrmMfe": {
+    "remoteEntry": "http://localhost:4202/remoteEntry.js"
+  }
+}

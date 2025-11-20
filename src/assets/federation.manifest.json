@@ -1,0 +1,4 @@
+{
+	"repoTasMfe": "http://localhost:4201/remoteEntry.json",
+	"repoFrmMfe": "http://localhost:4202/remoteEntry.json"
+}
